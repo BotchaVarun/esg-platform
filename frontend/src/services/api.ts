@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Configure Axios with proxy fallback or absolute URL if needed (using proxy by default)
 const api = axios.create({
-  baseURL: '',
+  baseURL: import.meta.env.VITE_API_URL || '',
   headers: {
     'Content-Type': 'application/json',
   },
