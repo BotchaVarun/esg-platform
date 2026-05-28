@@ -1,0 +1,25 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*/migrations/__pycache__/
+backend/*/__pycache__/
+backend/db.sqlite3
+backend/media/
+*.pyc
+
+# Node / JS
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.production
+frontend/.env.development
+
+# Environment
+.env
+backend/.env
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db

@@ -1,0 +1,8 @@
+Plant,Fuel Type,QTY,Unit,Procurement Cat,Posting Date,Vendor
+PL-041,diesel,1200,gallons,scope 1 fuel,2026-03-01,Shell Oil
+PL-041,petrol,4500,liters,scope 1 fuel,2026-03-05,Chevron
+PL-042,natural_gas,8000,kwh,scope 1 heating,2026-03-08,TXU Energy
+PL-041,diesel,-250,liters,scope 1 fuel,2026-03-12,Chevron
+,diesel,1000,liters,scope 1 fuel,2026-03-15,Chevron
+PL-041,petrol,150,barrels,scope 1 fuel,2026-03-18,Shell Oil
+PL-041,diesel,0,liters,scope 1 fuel,2026-03-20,Chevron

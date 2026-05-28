@@ -1,0 +1,8 @@
+Meter Number,Location,Start Date,End Date,Energy Used,UOM,Rate Code
+M-9941a,Dallas plant,2026-01-01,2026-02-01,15.5,mwh,industrial_tariff
+M-9941a,Dallas plant,2026-02-01,2026-03-01,12.5,mwh,industrial_tariff
+M-9941a,Dallas plant,2026-03-01,2026-04-01,180.0,mwh,industrial_tariff
+M-9941b,Houston facility,2026-02-15,2026-03-15,4500,kwh,commercial_tariff
+M-9941b,Houston facility,2026-03-15,2026-04-15,-200,kwh,commercial_tariff
+M-9941b,Houston facility,2026-04-15,2026-03-15,1000,kwh,commercial_tariff
+,Houston facility,2026-02-15,2026-03-15,2000,kwh,commercial_tariff

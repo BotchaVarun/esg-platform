@@ -1,0 +1,38 @@
+[
+  {
+    "Emp ID": "E-491",
+    "Travel Mode": "flight",
+    "From": "JFK",
+    "To": "LHR",
+    "Class": "business",
+    "Booked Date": "2026-02-15",
+    "Distance Traveled": 3450
+  },
+  {
+    "Emp ID": "E-205",
+    "Travel Mode": "flight",
+    "From": "SFO",
+    "To": "LAX",
+    "Class": "economy",
+    "Booked Date": "2026-02-18",
+    "Distance Traveled": null
+  },
+  {
+    "Emp ID": "E-881",
+    "Travel Mode": "rail",
+    "From": "CDG",
+    "To": "LHR",
+    "Class": "economy",
+    "Booked Date": "2026-02-20",
+    "Distance Traveled": 345
+  },
+  {
+    "Emp ID": "E-101",
+    "Travel Mode": "flight",
+    "From": "INVALID_CODE",
+    "To": "JFK",
+    "Class": "economy",
+    "Booked Date": "2026-02-22",
+    "Distance Traveled": 500
+  }
+]
